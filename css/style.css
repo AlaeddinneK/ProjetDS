@@ -1,0 +1,153 @@
+#myVideo {
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    min-width: 100%;
+    min-height: 100%;
+}
+#header {
+    position: fixed;
+    top: 0;
+    margin-top: 1%;
+    width: 97%;
+    background: rgba(255, 255, 255, 0.8);
+    padding: 1%;
+    border-radius: 10px;
+    display: inline;
+    z-index: 1;
+}
+#main {
+    margin-top: 7%;
+    z-index: 2;
+}
+#footer {
+    text-align: center;
+    bottom: 0;
+    margin-bottom: 1%;
+    position: fixed;
+    width: 99%;
+    background: rgba(255, 255, 255, 0.8);
+    border-radius: 10px;
+    z-index: 1;
+}
+#titleNav{
+    font-size: 30px;
+    font-weight: bold;
+    color: #171265;
+    margin-left: 2px;
+}
+nav,ul,li{
+    display: inline;
+    list-style-type: none;
+}
+a {
+    text-decoration: none;
+    color: #171265;
+    font-weight: bold;
+    padding: 10px;
+    font-size: 24px;
+}
+.linked:hover {
+    color: #ffffff;
+    background-color: #171265;
+}
+.content {
+    position:relative;
+    bottom: 0;
+    background: rgba(255, 255, 255, 0.5);
+    width: 58%;
+    margin: 15% 20%;
+    padding: 1%;
+    border-radius: 10px;
+    margin-bottom: 1%;
+}
+.title{
+    text-align: center;
+    font-weight: bold;
+    font-size: 25px;
+    color: #171265;
+}
+.title2{
+    font-weight: bold;
+    font-size: 20px;
+    color: black;
+}
+.paragraph{
+    font-size: 18px;
+    color: black;
+    font-style: oblique;
+    text-indent: 2%;
+    line-height: 1.4;
+}
+.link{
+    font-size: 18px;
+    color: rgb(45, 85, 122);
+    margin: 0;
+    padding: 0;
+}
+.social-media{
+    text-align: center;
+    margin-top: 1%;
+}
+.caption{
+    font-size: 14px;
+    color: #171265;
+    font-style: oblique;
+    text-align: center;
+    font-weight: bold;
+}
+.image{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 80%;
+    border-radius: 10px;
+}
+input{
+    width: 100%;
+    padding: 12px 20px;
+    margin: 8px 0;
+    box-sizing: border-box;
+    border: 2px solid #171265;
+    border-radius: 4px;
+}
+textarea{
+    width: 100%;
+    height: 150px;
+    padding: 12px 20px;
+    box-sizing: border-box;
+    border: 2px solid #171265;
+    border-radius: 4px;
+    resize: none;
+}
+label{
+    font-size: 18px;
+    color: #171265;
+    font-weight: bold;
+}
+input[type=submit], button[type=button] {
+    display: block;
+    margin: auto;
+    width: 60%;
+    background-color: #171265;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+label.option {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    color: black;
+    font-weight: normal;
+}
+label.option input {
+    margin: 0;
+}
+#result {
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+    margin-top: 20px;
+}
